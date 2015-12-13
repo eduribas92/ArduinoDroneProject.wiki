@@ -1,3 +1,5 @@
+13.10.2015:
+
 * 1 x Flycolor 15 Amp Multi-rotor ESC 2~4S with BEC (https://www.hobbyking.com/hobbyking/store/uh_viewItem.asp?idProduct=58262): US$7.65
 
 * 1 x 10x4.5 SF Props 2pc Standard Rotation/2 pc RH Rotation (Flouro Yellow) (https://www.hobbyking.com/hobbyking/store/uh_viewItem.asp?idProduct=25823): US$4.28
