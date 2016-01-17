@@ -13,3 +13,5 @@
 TOTAL: 31,85 € + 8,38 € = 40,23 € (40 € / 4 = 10 € per cap)
 
 ***
+
+[MPU-6050 Módulo 3 Ejes Giroscopio Acelerómetro Girocompás Sensor para Arduino](http://www.amazon.es/gp/product/B00SWO1LUE?psc=1&redirect=true&ref_=oh_aui_detailpage_o00_s00): € 6,75
