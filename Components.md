@@ -10,7 +10,7 @@
 
 * 1 x [GY-52 MPU-6050 3-Axis Gyroscope + Triaxial Accelerometer 6-Axis Stance Tilt Module for Arduino](http://www.dx.com/es/p/gy-52-mpu-6050-3-axis-gyroscope-triaxial-accelerometer-6-axis-stance-tilt-module-for-arduino-148654#.Vm2yF4Rbygw): 6.50€
 
-SUBTOTAL: 31.85 € + 8.38 € = 40.23 €
+SUBTOTAL: 31.85€ + 8.38€ = 40.23€
 
 ***
 
@@ -18,7 +18,7 @@ SUBTOTAL: 31.85 € + 8.38 € = 40.23 €
 
 * 1x [MPU-6050 Módulo 3 Ejes Giroscopio Acelerómetro Girocompás Sensor para Arduino](http://www.amazon.es/gp/product/B00SWO1LUE?psc=1&redirect=true&ref_=oh_aui_detailpage_o00_s00): 6.75€
 
-SUBTOTAL: 6.75 €
+SUBTOTAL: 6.75€
 
 ***
 
@@ -31,7 +31,16 @@ SUBTOTAL: 6.75 €
 * 1 x [Turnigy 3000mAh 3S 30C Lipo Pack (EU Warehouse)
 ](https://www.hobbyking.com/hobbyking/store/uh_viewItem.asp?idProduct=35867): US$22.19  
 
-* 2 x [Turnigy B4 Compact 35W 4A Automatic Balance Charger 2~4S Lipoly (EU Warehouse)
+* 1 x [Turnigy B4 Compact 35W 4A Automatic Balance Charger 2~4S Lipoly (EU Warehouse)
 ](https://www.hobbyking.com/hobbyking/store/uh_viewItem.asp?idProduct=73946): US$14.76
 
-SUBTOTAL: 101.58 €
+SUBTOTAL: 101.58€
+
+***
+
+05.05.2016:
+
+* 1 x [20 par/lote 3.5 mm bala dorado conector de la batería ESC Plug
+](http://es.aliexpress.com/item/30pairs-lot-3-5mm-Gold-Bullet-Connector-Battery-ESC-Plug-for-rc-helicopter-car-boat/1771673391.html?spm=2114.13010608.0.51.zMHgVl): 4.18€ 
+
+SUBTOTAL: 4.18€
