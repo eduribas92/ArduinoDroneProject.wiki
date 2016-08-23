@@ -10,10 +10,8 @@
 |  |  |  |  | SUBTOTAL: 6.75€ | E |
 | 15.02.2016 | [Hobby King 30A ESC 3A UBEC (EU warehouse)](https://www.hobbyking.com/hobbyking/store/uh_viewItem.asp?idProduct=37254) | US$11.5 | 4 | US$46.00 | E |
 | 15.02.2016 | [FC 28-22 Brushless Outrunner 1200kv (EU warehouse)](https://www.hobbyking.com/hobbyking/store/uh_viewItem.asp?idProduct=44352) | US$7.95 | 2 | US$15.90 | E |
-| 15.02.2016 | [Turnigy 3000mAh 3S 30C Lipo Pack (EU Warehouse)
-](https://www.hobbyking.com/hobbyking/store/uh_viewItem.asp?idProduct=35867) | US$22.19 | 1 | US$22.19 | E |
-| 15.02.2016 | [Turnigy B4 Compact 35W 4A Automatic Balance Charger 2~4S Lipoly (EU Warehouse)
-](https://www.hobbyking.com/hobbyking/store/uh_viewItem.asp?idProduct=73946) | US$14.76 | 1 | US$14.76 | E |
+| 15.02.2016 | [Turnigy 3000mAh 3S 30C Lipo Pack (EU Warehouse)](https://www.hobbyking.com/hobbyking/store/uh_viewItem.asp?idProduct=35867) | US$22.19 | 1 | US$22.19 | E |
+| 15.02.2016 | [Turnigy B4 Compact 35W 4A Automatic Balance Charger 2~4S Lipoly (EU Warehouse)](https://www.hobbyking.com/hobbyking/store/uh_viewItem.asp?idProduct=73946) | US$14.76 | 1 | US$14.76 | E |
 |  |  |  |  | SUBTOTAL: 101.58€ | E |
 | 05.05.2016 | [20 par/lote 3.5 mm bala dorado conector de la batería ESC Plug
 ](http://es.aliexpress.com/item/30pairs-lot-3-5mm-Gold-Bullet-Connector-Battery-ESC-Plug-for-rc-helicopter-car-boat/1771673391.html?spm=2114.13010608.0.51.zMHgVl) | 4.18€ | 1 | 4.18€ | E |
