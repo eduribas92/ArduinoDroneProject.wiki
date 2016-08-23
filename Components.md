@@ -15,17 +15,11 @@
 | 15.02.2016 | [Turnigy B4 Compact 35W 4A Automatic Balance Charger 2~4S Lipoly (EU Warehouse)
 ](https://www.hobbyking.com/hobbyking/store/uh_viewItem.asp?idProduct=73946) | US$14.76 | 1 | US$14.76 | E |
 |  |  |  |  | SUBTOTAL: 101.58€ | E |
+| 05.05.2016 | [20 par/lote 3.5 mm bala dorado conector de la batería ESC Plug
+](http://es.aliexpress.com/item/30pairs-lot-3-5mm-Gold-Bullet-Connector-Battery-ESC-Plug-for-rc-helicopter-car-boat/1771673391.html?spm=2114.13010608.0.51.zMHgVl) | 4.18€ | 1 | 4.18€ | E |
+|  |  |  |  | SUBTOTAL: 4.18€ | E |
 |  |  |  |  |  |  |
 |  |  |  |  |  |  |
 |  |  |  |  |  |  |
 |  |  |  |  |  |  |
-
-
-
-
-05.05.2016:
-
-* 1 x [20 par/lote 3.5 mm bala dorado conector de la batería ESC Plug
-](http://es.aliexpress.com/item/30pairs-lot-3-5mm-Gold-Bullet-Connector-Battery-ESC-Plug-for-rc-helicopter-car-boat/1771673391.html?spm=2114.13010608.0.51.zMHgVl): 4.18€ 
-
-SUBTOTAL: 4.18€
+|  |  |  |  |  |  |
